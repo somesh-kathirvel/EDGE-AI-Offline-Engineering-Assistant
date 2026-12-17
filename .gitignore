@@ -1,0 +1,42 @@
+
+# Python environments
+.venv/
+.venv_ai/
+venv/
+__pycache__/
+*.pyc
+
+# Local AI models
+models/
+
+# Generated embeddings
+data/embeddings/
+
+# Generated chunks and extracted data
+data/page_chunks/
+data/extracted_text/
+data/chunks.txt
+# Local databases
+data/database/
+
+# Uploaded datasheet library and PDFs
+data/library/
+*.pdf
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Backup files
+*_backup.py
+app_before_evidence_update.py
+
+# Archives and temporary files
+*.zip
+*.log
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
