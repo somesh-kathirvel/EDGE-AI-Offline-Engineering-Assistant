@@ -242,3 +242,8 @@ To make engineering datasheet analysis faster, easier, and more accessible throu
 
 \*\*EDGE AI – Offline Engineering Datasheet Assistant\*\*
 
+## Application Screenshots
+
+### EDGE AI Dashboard
+
+![EDGE AI Dashboard](screenshots/dashboard.png)
